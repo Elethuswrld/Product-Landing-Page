@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GizmoX - The Ultimate Gadget</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        animation: fadeIn 1.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+        background: #4CAF50;
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+        transition: transform 0.3s;
+    }
+
+    header:hover {
+        transform: scale(1.02);
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        padding: 15px 0;
+        display: block;
+        transition: color 0.3s, border-bottom 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: #4CAF50;
+        border-bottom: 2px solid #4CAF50;
+    }
+
+    section {
+        padding: 40px 20px;
+        max-width: 1000px;
+        margin: auto;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: space-around;
+    }
+
+    .feature {
+        flex: 1 1 200px;
+        background: #f4f4f4;
+        padding: 20px;
+        border-radius: 8px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .feature:hover {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    button {
+        background: #4CAF50;
+        color: white;
+        border: none;
+        padding: 15px 25px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+        background: #45a049;
+        transform: scale(1.05);
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+</style>
+
+</head>
+<body>
+    <header>
+        <h1>GizmoX</h1>
+        <p>The Ultimate Gadget for Your Smart Life</p>
+        <button>Buy Now</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="features">
+        <h2>Features</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>Smart Design</h3>
+                <p>Sleek, compact, and built to impress.</p>
+            </div>
+            <div class="feature">
+                <h3>High Performance</h3>
+                <p>Fast, reliable, and efficient for all tasks.</p>
+            </div>
+            <div class="feature">
+                <h3>Connectivity</h3>
+                <p>Seamlessly connects to all your devices.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <h2>Pricing</h2>
+        <p>Starting at <strong>R600</strong>. Upgrade for premium features.</p>
+        <button>Order Now</button>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@gizmox.com | Phone: +27 23 456 7890</p>
+    </section>
+
+    <footer>
+        &copy; 2025 GizmoX. All rights reserved.
+    </footer>
+</body>
+</html>
